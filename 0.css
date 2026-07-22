@@ -45,7 +45,7 @@
   .dw-body {
     font: 14px 'IBM Plex Sans Thai Looped';
     font-weight: 300;
-    width: 550px;
+    max-width: 550px;
     margin: auto;
     text-align: justify;
     letter-spacing: -.2px;
